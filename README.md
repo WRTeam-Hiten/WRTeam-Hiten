@@ -14,11 +14,11 @@
 - 📫 Reach me through **[my contact form](https://wrteam-hiten.github.io/#contact)**
 - ⚡ Fun fact: my knight is made of **more than 400 parts**
 
-## 🌐 Connect with me
+### 🌐 Connect with me
 
 **[Portfolio](https://wrteam-hiten.github.io)** · **[Coursebliz live demo](https://coursebliz.web.app)** · **[Work with me](https://wrteam-hiten.github.io/#contact)**
 
-## 🛠️ Languages and tools
+### 🛠️ Languages and tools
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,blender,git,github" alt="Flutter, Dart, Blender, Git, GitHub">
 
