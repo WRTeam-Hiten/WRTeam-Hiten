@@ -1,11 +1,33 @@
 <div align="center">
 
-# ⚔️ Hiten Vaghjiyani
+# 👋 Hi, I am Hiten Vaghjiyani
 
-### Flutter developer by day · 3D world builder on the side
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E0B36A&center=true&vCenter=true&width=600&lines=Flutter+developer;3D+artist+in+Blender;From+a+coffee+mug+to+a+castle" alt="Flutter developer and 3D artist in Blender">
 
-[Portfolio](https://wrteam-hiten.github.io) · [Coursebliz live demo](https://coursebliz.web.app) · [Work with me](https://wrteam-hiten.github.io/#contact)
+</div>
 
+<img src="https://wrteam-hiten.github.io/media/me_desk.webp" align="right" width="330" alt="3D character of Hiten working at a desk">
+
+- 🔭 I build apps with **Flutter**
+- 🧊 I make **3D art in Blender** on the side
+- 💬 Ask me about **Flutter, app design and 3D**
+- 📫 Reach me through **[my contact form](https://wrteam-hiten.github.io/#contact)**
+- ⚡ Fun fact: my knight is made of **more than 400 parts**
+
+## 🌐 Connect with me
+
+**[Portfolio](https://wrteam-hiten.github.io)** · **[Coursebliz live demo](https://coursebliz.web.app)** · **[Work with me](https://wrteam-hiten.github.io/#contact)**
+
+## 🛠️ Languages and tools
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,blender,git,github" alt="Flutter, Dart, Blender, Git, GitHub">
+
+<br clear="right">
+
+## 📊 GitHub stats
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=WRTeam-Hiten&theme=tokyonight" alt="GitHub contribution streak">
 </div>
 
 ## 🗡️ Play: The Knight at the Gate
@@ -110,18 +132,7 @@ Three quick Flutter questions. Answer in your head, then click to check.
 
 Got all three? [Let's build something](https://wrteam-hiten.github.io/#contact).
 
-## 🧙 Character sheet
-
-```dart
-class Hiten extends Developer {
-  final role = 'Flutter developer';
-  final experience = '1+ year';
-  final sideQuest = '3D art in Blender';
-  final stack = ['Flutter', 'Dart', 'Blender'];
-}
-```
-
-## 🛠️ What I can do for you
+## 💼 What I can do for you
 
 | Service | What you get |
 | --- | --- |
