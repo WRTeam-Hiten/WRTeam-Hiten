@@ -24,12 +24,6 @@
 
 <br clear="right">
 
-## 📊 GitHub stats
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=WRTeam-Hiten&theme=tokyonight" alt="GitHub contribution streak">
-</div>
-
 ## 🗡️ Play: The Knight at the Gate
 
 <details>
