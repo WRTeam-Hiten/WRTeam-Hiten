@@ -74,6 +74,42 @@ Bold. He is made of more than 400 separate parts and you are holding a coffee mu
 </blockquote>
 </details>
 
+## 🧩 Guess the widget
+
+Three quick Flutter questions. Answer in your head, then click to check.
+
+**1. A child in a <code>Row</code> should fill the leftover space. What do you wrap it in?**
+
+<details>
+<summary>Show answer</summary>
+<br>
+
+✅ <code>Expanded</code>
+
+</details>
+
+**2. Which call tells a <code>StatefulWidget</code> to rebuild?**
+
+<details>
+<summary>Show answer</summary>
+<br>
+
+✅ <code>setState()</code>
+
+</details>
+
+**3. Your title is hiding behind the phone's notch. Which widget saves it?**
+
+<details>
+<summary>Show answer</summary>
+<br>
+
+✅ <code>SafeArea</code>
+
+</details>
+
+Got all three? [Let's build something](https://wrteam-hiten.github.io/#contact).
+
 ## 🧙 Character sheet
 
 ```dart
